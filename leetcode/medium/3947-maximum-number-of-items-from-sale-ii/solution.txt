@@ -1,0 +1,16 @@
+ost;b--){
+        //                   dp[b] = max(dp[b],dp[b-cost]+value);
+        //               }
+        //                 cnt -=curr;
+        //                 take<<=1;
+        //             }
+        //             // uske baad unlimited copies
+        //             // value = 1
+
+        //             for(int b=price;b<=budget;b++){
+        //                 dp[b]=max(dp[b] , dp[b-price]+1);
+        //             }
+        //         }
+
+        //         return dp[budget];
+// };
