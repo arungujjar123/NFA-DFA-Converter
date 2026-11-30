@@ -1,0 +1,24 @@
+{
+  "title": "Apply Discount Every n Orders",
+  "titleSlug": "apply-discount-every-n-orders",
+  "frontendQuestionId": "1357",
+  "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "Design"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-11-30T17:53:15.196Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "EXTERNAL",
+  "helpLabel": "Used external help",
+  "focusSeconds": null,
+  "syncedAt": "2026-11-30T17:53:20.670Z"
+}
