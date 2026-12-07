@@ -1,0 +1,19 @@
+class Solution {
+public:
+    ListNode* addTwoNumbers(ListNode* l1, ListNode* l2) {
+
+        // Answer linked list ka head aur tail
+        ListNode* ansHead = NULL;
+        ListNode* ansTail = NULL;
+
+        // Carry store karne ke liye
+        int carry = 0;
+
+        // Jab tak kisi list mein node bachi hai ya carry bachi hai
+        while (l1 != NULL || l2 != NULL || carry != 0) {
+
+            // Default value 0 rakho
+            int val1 = 0;
+            int val2 = 0;
+
+            // Agar l1 
