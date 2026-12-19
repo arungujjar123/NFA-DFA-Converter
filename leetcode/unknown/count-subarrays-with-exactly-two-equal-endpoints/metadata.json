@@ -1,0 +1,20 @@
+{
+  "title": "count-subarrays-with-exactly-two-equal-endpoints",
+  "titleSlug": "count-subarrays-with-exactly-two-equal-endpoints",
+  "frontendQuestionId": null,
+  "leetcodeUrl": "https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/",
+  "difficulty": "Unknown",
+  "topics": [],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-19T15:28:30.899Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-19T15:28:33.008Z"
+}
