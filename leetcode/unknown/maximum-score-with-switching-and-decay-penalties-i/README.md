@@ -1,0 +1,1 @@
+<h2><a href="https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/">maximum-score-with-switching-and-decay-penalties-i</a></h2><h3>Unknown</h3><hr>Problem description not found.
