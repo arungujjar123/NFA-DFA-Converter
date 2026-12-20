@@ -1,0 +1,20 @@
+{
+  "title": "Sum of Subarray Extremum Ratios III",
+  "titleSlug": "sum-of-subarray-extremum-ratios-iii",
+  "frontendQuestionId": "4149",
+  "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/",
+  "difficulty": "Medium",
+  "topics": [],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-20T18:33:07.818Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-20T18:33:16.398Z"
+}
