@@ -1,0 +1,24 @@
+{
+  "title": "Subsets II",
+  "titleSlug": "subsets-ii",
+  "frontendQuestionId": "90",
+  "leetcodeUrl": "https://leetcode.com/problems/subsets-ii/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Backtracking",
+    "Bit Manipulation"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-27T20:00:46.153Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-27T20:00:48.014Z"
+}

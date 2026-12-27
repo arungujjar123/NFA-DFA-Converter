@@ -1,0 +1,19 @@
+class Solution {
+public:
+
+    void solve(vector<int>& nums, int index,
+               vector<int>& output,
+               vector<vector<int>>& ans) {
+
+        // Har call par current subset store kar do
+        ans.push_back(output);
+
+        // Current level ke saare choices
+        for (int i = index; i < nums.size(); i++) {
+
+            // Same recursion level par duplicate skip karo
+            if (i > index && nums[i] == nums[i - 1]) {
+                continue;
+            }
+
+            //
