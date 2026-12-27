@@ -1,0 +1,24 @@
+{
+  "title": "Traffic Signal Color",
+  "titleSlug": "traffic-signal-color",
+  "frontendQuestionId": "3894",
+  "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-27T20:06:11.230Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "NONE",
+  "helpLabel": "Solved solo",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-27T20:06:16.732Z"
+}
