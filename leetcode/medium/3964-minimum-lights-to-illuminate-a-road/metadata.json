@@ -1,0 +1,23 @@
+{
+  "title": "Minimum Lights to Illuminate a Road",
+  "titleSlug": "minimum-lights-to-illuminate-a-road",
+  "frontendQuestionId": "3964",
+  "leetcodeUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-28T18:34:16.040Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "EXTERNAL",
+  "helpLabel": "Used external help",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-28T18:34:19.273Z"
+}
