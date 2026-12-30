@@ -1,0 +1,31 @@
+AX;
+
+       
+
+        for(int i=0;i<coins.size();i++){
+            int ans = solveMem(coins,x-coins[i],dp);
+
+            if(ans!=INT_MAX){
+                mini = min(mini,1+ans);
+                // like jis coin par hum kade hai woh use ho chukha hai like 7-1=6 toh 7 par ek bbar use kar chukhe hai 1 ko and ans mein 6 wale ke answer hi ayenge 
+            }
+        }
+
+        dp[x]=mini;
+        return mini;
+    }
+    int coinChange(vector<int>& coins, int amount) {
+        int n = coins.size();
+
+        vector<int>dp(amount+1,-1);
+
+        int ans = solveMem(coins,amount,dp);
+
+
+        // int ans = solveRec(coins,amount);
+        if(ans==INT_MAX)
+        return -1;
+        else
+        return ans;
+    }
+};
