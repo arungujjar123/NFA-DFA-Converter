@@ -1,0 +1,28 @@
+ (dp[n] != -1) {
+            return dp[n];
+        }
+
+        // Include current house
+        int incl = nums[n] + solve(nums, n - 2, dp);
+
+        // Exclude current house
+        int excl = solve(nums, n - 1, dp);
+
+        dp[n] = max(incl, excl);
+
+        return dp[n];
+    }
+
+    int rob(vector<int>& nums) {
+
+        int n = nums.size();
+
+        vector<int> dp(n, -1);
+
+        return solve(nums, n - 1, dp);
+    }
+};
+// but ye wla simple wahi maximum sum wala hi hai bas nam house robber hai 
+// maximum sum of two non adjacent element wala logic hi laga hai bas isme cheeze cycle mein hai toh agar 1
+// ko lutenge toh automatically last wale ko paal lag jayega toh isliye hum idhar ek bari first lete and ek bari second lete dono ke hisab se answer nikalte hai 
+// then hum uska  max le lete hai 

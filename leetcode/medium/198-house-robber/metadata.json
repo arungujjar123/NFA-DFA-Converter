@@ -1,0 +1,23 @@
+{
+  "title": "House Robber",
+  "titleSlug": "house-robber",
+  "frontendQuestionId": "198",
+  "leetcodeUrl": "https://leetcode.com/problems/house-robber/",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "language": "Unknown",
+  "verdict": "Accepted",
+  "submissionId": null,
+  "submittedAt": "2026-12-31T20:31:43.011Z",
+  "runtimeMs": null,
+  "memoryKb": null,
+  "totalCorrect": null,
+  "totalTestcases": null,
+  "helpType": "PENDING_SELF_REPORT",
+  "helpLabel": "Pending self report",
+  "focusSeconds": null,
+  "syncedAt": "2026-12-31T20:31:45.079Z"
+}
